@@ -4,7 +4,7 @@
     <!-- Required for HapticFeedback.heavyImpact() vibration on order alerts -->
     <uses-permission android:name="android.permission.VIBRATE"/>
     <application
-        android:label="Orderlii Staff"
+        android:label="Orderlyy Staff"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
